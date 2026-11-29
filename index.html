@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURELIA | Artisan Coffee & Roastery</title>
+  <meta name="description" content="Aurelia Cafe & Roastery - Handcrafted specialty coffee, single origin beans, and artisanal pastries in a luxury minimal setting.">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header" id="header">
+    <div class="header-container">
+      <a href="#hero" class="brand-logo">
+        <span class="logo-mark">
+          <svg viewBox="0 0 40 40" width="36" height="36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="20" cy="20" r="18.5" stroke="currentColor" stroke-width="1.2" stroke-dasharray="2 3"/>
+            <path d="M20 7C20 7 12 17.5 12 23C12 27.4183 15.5817 31 20 31C24.4183 31 28 27.4183 28 23C28 17.5 20 7 20 7Z" stroke="url(#goldGrad)" stroke-width="1.8" stroke-linejoin="round"/>
+            <path d="M20 16V26M16 22H24" stroke="url(#goldGrad)" stroke-width="1.2" stroke-linecap="round"/>
+            <defs>
+              <linearGradient id="goldGrad" x1="12" y1="7" x2="28" y2="31" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#E5C378"/>
+                <stop offset="0.5" stop-color="#C5A059"/>
+                <stop offset="1" stop-color="#8C6D2D"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <div class="logo-text">
+          <span class="brand-name">AURELIA</span>
+          <span class="brand-sub">ARTISAN COFFEE</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="nav-menu" id="navMenu">
+        <a href="#about" class="nav-link">Our Craft</a>
+        <a href="#menu" class="nav-link">Coffee Menu</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#reviews" class="nav-link">Reviews</a>
+        <a href="#location" class="nav-link">Visit Us</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="header-actions">
+        <div class="live-status-badge" id="liveStatus">
+          <span class="status-dot"></span>
+          <span class="status-text">Checking hours...</span>
+        </div>
+        <a href="#contact" class="btn btn-gold btn-sm nav-cta">Reserve a Table</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section with Luxury Animations -->
+    <section class="hero-section" id="hero">
+      <div class="hero-bg-pattern"></div>
+      
+      <!-- Ambient Gold Glows -->
+      <div class="ambient-glow glow-top"></div>
+      <div class="ambient-glow glow-bottom"></div>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="hero-badge animate-fade-down">
+            <span class="badge-icon">✦</span>
+            <span>MICRO-LOT SPECIALTY COFFEE &amp; ROASTERY</span>
+            <span class="badge-icon">✦</span>
+          </div>
+
+          <h1 class="hero-title animate-title">
+            Crafted in Silence. <br>
+            <span class="gold-gradient-text">Perfected in Gold.</span>
+          </h1>
+
+          <p class="hero-description animate-fade-up delay-1">
+            Immerse yourself in a sanctuary of refined taste. From hand-picked Ethiopian Geisha lots to slow-steeped nitro brews, every cup is an architectural balance of aroma, temperature, and soul.
+          </p>
+
+          <div class="hero-cta-group animate-fade-up delay-2">
+            <a href="#menu" class="btn btn-gold btn-lg">
+              <span>Explore The Brews</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#location" class="btn btn-outline-gold btn-lg">
+              <span>Visit Roastery</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="3"/><path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"/></svg>
+            </a>
+          </div>
+
+          <!-- Quick Metrics Bar -->
+          <div class="hero-metrics animate-fade-up delay-3">
+            <div class="metric-item">
+              <span class="metric-val">89+</span>
+              <span class="metric-label">Cup Specialty Score</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-val">100%</span>
+              <span class="metric-label">Direct Trade Arabica</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-val">4.9 ★</span>
+              <span class="metric-label">1,450+ Verified Reviews</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Showcase Card with Steam & Animations -->
+        <div class="hero-visual animate-scale-in">
+          <div class="hero-card-frame">
+            <div class="gold-corner top-left"></div>
+            <div class="gold-corner top-right"></div>
+            <div class="gold-corner bottom-left"></div>
+            <div class="gold-corner bottom-right"></div>
+
+            <div class="hero-image-wrapper">
+              <!-- Steam Animation Elements -->
+              <div class="steam-container">
+                <span class="steam steam-1"></span>
+                <span class="steam steam-2"></span>
+                <span class="steam steam-3"></span>
+              </div>
+              
+              <img 
+                src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=1000&q=80" 
+                alt="Aurelia Signature Golden Pour Over Coffee" 
+                class="hero-img"
+                loading="eager"
+              >
+
+              <!-- Floating Accent Badge -->
+              <div class="floating-pill floating-coffee-pill">
+                <div class="pill-dot"></div>
+                <div>
+                  <div class="pill-sub">Today's Single Origin</div>
+                  <div class="pill-title">Yirgacheffe Floral Honey</div>
+                </div>
+                <div class="pill-gold-tag">92 PTS</div>
+              </div>
+
+              <!-- Tasting Note Floating Badge -->
+              <div class="floating-pill floating-temp-pill">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C5A059" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                <span>Freshly Roasted Daily</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Craft & Philosophy (Minimal Editorial) -->
+    <section class="section-craft" id="about">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">THE PHILOSOPHY</span>
+          <h2 class="section-title">An Obsession with the <span class="gold-gradient-text">Golden Ratio</span></h2>
+          <div class="title-separator">
+            <span class="line"></span>
+            <span class="diamond">◆</span>
+            <span class="line"></span>
+          </div>
+          <p class="section-desc max-w-700">
+            Coffee is not merely fuel; it is a delicate alchemical ritual. We curate micro-lots from volcanic slopes in Central America, Ethiopian highlands, and Sumatra estates, roasted in micro-batches with meticulous temperature curves.
+          </p>
+        </div>
+
+        <div class="craft-grid">
+          <div class="craft-card">
+            <div class="craft-num">01</div>
+            <div class="craft-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <h3>Micro-Batch Roasting</h3>
+            <p>Every lot is roasted under 4.5kg batches to highlight delicate floral notes, crisp acidity, and velvet body without bitterness.</p>
+          </div>
+
+          <div class="craft-card featured">
+            <div class="craft-num">02</div>
+            <div class="craft-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            </div>
+            <h3>Sustainably Direct-Trade</h3>
+            <p>We work one-on-one with indigenous farmers, guaranteeing ethical wages that exceed standard fair-trade benchmarks by over 60%.</p>
+          </div>
+
+          <div class="craft-card">
+            <div class="craft-num">03</div>
+            <div class="craft-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>Mineral-Tuned Water</h3>
+            <p>We re-mineralize our water filtration to an exact 120 PPM ratio of magnesium and calcium ions to extract optimum flavor clarity.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Coffee Menu Section with Filtering -->
+    <section class="section-menu" id="menu">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">CURATED SELECTION</span>
+          <h2 class="section-title">The Aurelia <span class="gold-gradient-text">Brew Catalog</span></h2>
+          <div class="title-separator">
+            <span class="line"></span>
+            <span class="diamond">◆</span>
+            <span class="line"></span>
+          </div>
+          <p class="section-desc max-w-700">
+            Handcrafted beverages calibrated by our master baristas. Click on any brew to view origin profiles and tasting notes.
+          </p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="menu-tabs">
+          <button class="tab-btn active" data-filter="all">All Coffees</button>
+          <button class="tab-btn" data-filter="signature">Signature &amp; Gold</button>
+          <button class="tab-btn" data-filter="espresso">Espresso Bar</button>
+          <button class="tab-btn" data-filter="pourover">Filter &amp; Pour Over</button>
+          <button class="tab-btn" data-filter="cold">Cold &amp; Nitro</button>
+          <button class="tab-btn" data-filter="bakery">Artisan Pastries</button>
+        </div>
+
+        <!-- Coffee Items Grid -->
+        <div class="coffee-grid" id="coffeeGrid">
+          <!-- Populated by JavaScript -->
+        </div>
+
+        <!-- Menu Footer Note -->
+        <div class="menu-notice">
+          <span class="notice-gold-dot"></span>
+          <span>Alternative milks (Oat, House Almond, Pistachio) &amp; Decaf Swiss-Water available on request.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Roastery Experience & Ambience Showcase -->
+    <section class="section-experience" id="experience">
+      <div class="container">
+        <div class="exp-wrapper">
+          <div class="exp-visual">
+            <div class="exp-img-box large">
+              <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=900&q=80" alt="Coffee bar with gold accents and baristas" loading="lazy">
+            </div>
+            <div class="exp-img-box small">
+              <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80" alt="Espresso preparation ritual" loading="lazy">
+            </div>
+            <div class="exp-badge-float">
+              <span class="exp-badge-year">EST. 2021</span>
+              <span class="exp-badge-text">Designed for contemplative moments &amp; conversation</span>
+            </div>
+          </div>
+
+          <div class="exp-content">
+            <span class="section-subtitle">THE SPACE</span>
+            <h2 class="section-title">A Sanctuary in <br><span class="gold-gradient-text">Black, White &amp; Gold</span></h2>
+            <div class="title-separator left">
+              <span class="line"></span>
+              <span class="diamond">◆</span>
+              <span class="line"></span>
+            </div>
+            <p class="exp-text">
+              We designed Aurelia as an architectural respite from the clamor of everyday life. Matte black basalt stone countertops, natural white lime plaster walls, and warm brushed brass fixtures cultivate an atmosphere of warm minimalism.
+            </p>
+            <ul class="exp-features">
+              <li>
+                <span class="feat-check">✓</span>
+                <div>
+                  <strong>Acoustic Calm:</strong> Acoustic felt walls ensure conversations stay quiet and intimate.
+                </div>
+              </li>
+              <li>
+                <span class="feat-check">✓</span>
+                <div>
+                  <strong>Work &amp; Flow Stations:</strong> Discrete recessed power bays with high-speed 1Gbps fiber.
+                </div>
+              </li>
+              <li>
+                <span class="feat-check">✓</span>
+                <div>
+                  <strong>Omakase Coffee Tasting:</strong> 45-minute guided flights hosted weekend afternoons.
+                </div>
+              </li>
+            </ul>
+            <a href="#contact" class="btn btn-outline-gold">Book a Coffee Tasting Session</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Reviews / Testimonials -->
+    <section class="section-reviews" id="reviews">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">VOICES OF CONNOISSEURS</span>
+          <h2 class="section-title">Patron <span class="gold-gradient-text">Reflections</span></h2>
+          <div class="title-separator">
+            <span class="line"></span>
+            <span class="diamond">◆</span>
+            <span class="line"></span>
+          </div>
+          <p class="section-desc max-w-700">
+            Over 1,450 verified coffee enthusiasts, neighborhood regulars, and international roasters share their moments at Aurelia.
+          </p>
+        </div>
+
+        <!-- Overall Rating Card -->
+        <div class="rating-overview-card">
+          <div class="overview-score">
+            <span class="big-score">4.9</span>
+            <div class="score-stars">★★★★★</div>
+            <span class="score-count">Based on 1,482 authentic reviews</span>
+          </div>
+          <div class="rating-bars">
+            <div class="bar-row">
+              <span>5 Star</span>
+              <div class="bar-track"><div class="bar-fill" style="width: 93%;"></div></div>
+              <span>93%</span>
+            </div>
+            <div class="bar-row">
+              <span>4 Star</span>
+              <div class="bar-track"><div class="bar-fill" style="width: 6%;"></div></div>
+              <span>6%</span>
+            </div>
+            <div class="bar-row">
+              <span>3 Star</span>
+              <div class="bar-track"><div class="bar-fill" style="width: 1%;"></div></div>
+              <span>1%</span>
+            </div>
+          </div>
+          <div class="overview-cta">
+            <button class="btn btn-gold btn-sm" id="openReviewModalBtn">Write a Review</button>
+          </div>
+        </div>
+
+        <!-- Reviews Grid -->
+        <div class="reviews-grid" id="reviewsContainer">
+          <!-- Dynamically Rendered Reviews -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Location & Opening Hours Section -->
+    <section class="section-location" id="location">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">FIND OUR SANCTUARY</span>
+          <h2 class="section-title">Roastery &amp; <span class="gold-gradient-text">Location</span></h2>
+          <div class="title-separator">
+            <span class="line"></span>
+            <span class="diamond">◆</span>
+            <span class="line"></span>
+          </div>
+          <p class="section-desc max-w-700">
+            Located in the cultural arts district. Step in for quiet mornings, afternoon work sprints, or evening espresso flights.
+          </p>
+        </div>
+
+        <div class="location-grid">
+          <!-- Information & Hours -->
+          <div class="location-info-card">
+            <div class="info-badge">
+              <span class="live-pulse"></span>
+              <span id="locationHoursStatus">Open Now · Closes at 9:00 PM</span>
+            </div>
+
+            <h3 class="location-name">Aurelia Roastery &amp; Flagship Cafe</h3>
+            <p class="location-address">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C5A059" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>148 Goldstone Promenade, Grand Arts District, NY 10012</span>
+            </p>
+
+            <div class="hours-table">
+              <h4>Hours of Ritual</h4>
+              <div class="hours-row" data-day="1">
+                <span>Monday – Thursday</span>
+                <strong>7:00 AM – 8:00 PM</strong>
+              </div>
+              <div class="hours-row active-day" data-day="5">
+                <span>Friday</span>
+                <strong>7:00 AM – 9:00 PM</strong>
+              </div>
+              <div class="hours-row" data-day="6">
+                <span>Saturday</span>
+                <strong>8:00 AM – 9:00 PM</strong>
+              </div>
+              <div class="hours-row" data-day="0">
+                <span>Sunday</span>
+                <strong>8:00 AM – 7:00 PM</strong>
+              </div>
+            </div>
+
+            <div class="amenities-list">
+              <div class="amenity-tag"><span>📶</span> 1Gbps Fiber Wi-Fi</div>
+              <div class="amenity-tag"><span>⚡</span> Quiet Laptop Bays</div>
+              <div class="amenity-tag"><span>🐾</span> Dog Friendly Patio</div>
+              <div class="amenity-tag"><span>♿</span> ADA Accessible</div>
+              <div class="amenity-tag"><span>🅿️</span> Valet &amp; Garage Parking</div>
+            </div>
+
+            <div class="location-actions">
+              <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">
+                Get Directions
+              </a>
+              <a href="tel:+18005552873" class="btn btn-outline-gold btn-sm">
+                Call Roastery: (800) 555-AURE
+              </a>
+            </div>
+          </div>
+
+          <!-- Stylized Interactive Map Simulation -->
+          <div class="location-map-card">
+            <div class="map-visual">
+              <div class="map-grid-overlay"></div>
+              
+              <!-- Map Landmarks -->
+              <div class="map-road road-h"></div>
+              <div class="map-road road-v"></div>
+              <div class="map-street-label street-1">Goldstone Promenade</div>
+              <div class="map-street-label street-2">Artisan Avenue</div>
+
+              <!-- Animated Gold Pin -->
+              <div class="map-pin-pulse"></div>
+              <div class="map-pin">
+                <div class="pin-inner">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="#0A0A0A"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                </div>
+                <div class="pin-tooltip">
+                  <strong>AURELIA</strong>
+                  <span>Flagship Cafe</span>
+                </div>
+              </div>
+
+              <!-- Map Navigation Control -->
+              <div class="map-controls">
+                <button aria-label="Zoom in" class="map-btn">+</button>
+                <button aria-label="Zoom out" class="map-btn">−</button>
+              </div>
+
+              <!-- Subway & Transit Note -->
+              <div class="transit-note">
+                <span class="transit-badge">MTA</span>
+                <span>Spring St &amp; Prince St Stations (2 min walk)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservation & Contact Section -->
+    <section class="section-contact" id="contact">
+      <div class="container">
+        <div class="contact-card-box">
+          <div class="contact-info-col">
+            <span class="section-subtitle">CONNECT WITH US</span>
+            <h2 class="section-title">Reserve a Table or <br><span class="gold-gradient-text">Say Hello</span></h2>
+            <div class="title-separator left">
+              <span class="line"></span>
+              <span class="diamond">◆</span>
+              <span class="line"></span>
+            </div>
+            <p class="contact-desc">
+              Whether you are planning a private morning coffee cupping, seeking wholesale beans for your restaurant, or simply wish to reserve an afternoon table, our concierge team is at your disposal.
+            </p>
+
+            <div class="contact-details">
+              <div class="detail-row">
+                <div class="detail-icon">✉</div>
+                <div>
+                  <div class="detail-label">Email Concierge</div>
+                  <a href="mailto:concierge@aureliacoffee.com">concierge@aureliacoffee.com</a>
+                </div>
+              </div>
+              <div class="detail-row">
+                <div class="detail-icon">☎</div>
+                <div>
+                  <div class="detail-label">Direct Line</div>
+                  <a href="tel:+18005552873">+1 (800) 555-2873</a>
+                </div>
+              </div>
+              <div class="detail-row">
+                <div class="detail-icon">✦</div>
+                <div>
+                  <div class="detail-label">Private Events &amp; Cupping</div>
+                  <span>Available Mon-Thu evenings for groups of 6–24</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Social Handles -->
+            <div class="social-links">
+              <a href="#" class="social-link" title="Instagram">IG</a>
+              <a href="#" class="social-link" title="Twitter / X">X</a>
+              <a href="#" class="social-link" title="TikTok">TT</a>
+              <a href="#" class="social-link" title="Spotify">SP</a>
+            </div>
+          </div>
+
+          <!-- Interactive Form -->
+          <div class="contact-form-col">
+            <form id="contactForm" class="contact-form" novalidate>
+              <h3 class="form-title">Send a Dispatch / Table Inquiry</h3>
+
+              <div class="form-group">
+                <label for="formName">Full Name *</label>
+                <input type="text" id="formName" name="name" placeholder="E.g., Eleanor Vance" required>
+                <span class="field-error" id="nameError"></span>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="formEmail">Email Address *</label>
+                  <input type="email" id="formEmail" name="email" placeholder="eleanor@domain.com" required>
+                  <span class="field-error" id="emailError"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="formPhone">Phone Number</label>
+                  <input type="tel" id="formPhone" name="phone" placeholder="+1 (555) 000-0000">
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="formReason">Inquiry Nature</label>
+                  <select id="formReason" name="reason">
+                    <option value="reserve">Table Reservation</option>
+                    <option value="cupping">Private Coffee Tasting</option>
+                    <option value="wholesale">Wholesale &amp; Roastery Accounts</option>
+                    <option value="catering">Corporate Coffee Catering</option>
+                    <option value="general">General Inquiries</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="formGuests">Party Size / Date</label>
+                  <input type="text" id="formGuests" name="guests" placeholder="2 Guests, This Friday">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="formMessage">Message &amp; Special Requests *</label>
+                <textarea id="formMessage" name="message" rows="4" placeholder="Tell us about your timing, preferred bean profile, or dietary preferences..." required></textarea>
+                <span class="field-error" id="messageError"></span>
+              </div>
+
+              <button type="submit" class="btn btn-gold btn-block" id="submitBtn">
+                <span class="btn-text">Transmit Request</span>
+                <span class="btn-spinner"></span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Banner -->
+    <section class="section-newsletter">
+      <div class="container text-center">
+        <span class="section-subtitle">THE CONNOISSEUR SOCIETY</span>
+        <h2 class="newsletter-title">Receive First Allocation of <span class="gold-gradient-text">Rare Micro-Lots</span></h2>
+        <p class="newsletter-desc max-w-600">
+          Subscribers receive secret tasting notes, private invitations to harvest releases, and 15% off their initial bean order.
+        </p>
+
+        <form id="newsletterForm" class="newsletter-form">
+          <input type="email" id="nlEmail" placeholder="Enter your private email..." required>
+          <button type="submit" class="btn btn-gold">Join Society</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="gold-gradient-text brand-title">AURELIA</span>
+            <span class="brand-tag">EST. 2021 · NEW YORK</span>
+          </div>
+          <p class="footer-bio">
+            An artisan temple devoted to clean extraction, sustainable origins, and quiet luxury.
+          </p>
+        </div>
+
+        <div class="footer-links-group">
+          <div class="footer-col">
+            <h4>Ritual</h4>
+            <a href="#menu">Pour Over Lots</a>
+            <a href="#menu">Espresso Bar</a>
+            <a href="#menu">Nitro Cold Brew</a>
+            <a href="#menu">Gold Signature</a>
+          </div>
+          <div class="footer-col">
+            <h4>The House</h4>
+            <a href="#about">Philosophy</a>
+            <a href="#experience">The Space</a>
+            <a href="#reviews">Patron Praise</a>
+            <a href="#location">Find Us</a>
+          </div>
+          <div class="footer-col">
+            <h4>Hours</h4>
+            <p>Mon - Thu: 7am - 8pm</p>
+            <p>Fri - Sat: 7am - 9pm</p>
+            <p>Sun: 8am - 7pm</p>
+            <p class="footer-subtext">Holidays announced via IG</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear">2026</span> Aurelia Coffee Roasters Ltd. All rights reserved.</p>
+        <div class="footer-meta-links">
+          <a href="#">Privacy Protocol</a>
+          <span>·</span>
+          <a href="#">Terms of Service</a>
+          <span>·</span>
+          <a href="#">Accessibility</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Product Quick-View & Tasting Notes Modal -->
+  <div class="modal-backdrop" id="coffeeModal" aria-hidden="true">
+    <div class="modal-dialog">
+      <button class="modal-close-btn" id="closeModalBtn" aria-label="Close dialog">&times;</button>
+      <div class="modal-content-grid" id="modalContent">
+        <!-- Rendered via JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Review Submission Modal -->
+  <div class="modal-backdrop" id="reviewModal" aria-hidden="true">
+    <div class="modal-dialog modal-sm">
+      <button class="modal-close-btn" id="closeReviewModalBtn" aria-label="Close review dialog">&times;</button>
+      <div class="review-modal-content">
+        <h3 class="modal-heading">Leave a Connoisseur Review</h3>
+        <p class="modal-sub">Share your sensory impressions with our community.</p>
+
+        <form id="newReviewForm" class="review-form">
+          <div class="form-group">
+            <label>Your Rating</label>
+            <div class="star-rating-select" id="starRatingSelect">
+              <span data-star="1">★</span>
+              <span data-star="2">★</span>
+              <span data-star="3">★</span>
+              <span data-star="4">★</span>
+              <span data-star="5" class="active">★</span>
+            </div>
+            <input type="hidden" id="reviewScore" value="5">
+          </div>
+
+          <div class="form-group">
+            <label for="revAuthor">Your Name</label>
+            <input type="text" id="revAuthor" placeholder="e.g. Marcus Thorne" required>
+          </div>
+
+          <div class="form-group">
+            <label for="revFavorite">Favorite Brew Ordered</label>
+            <input type="text" id="revFavorite" placeholder="e.g. Aurelia 24K Gold Latte" required>
+          </div>
+
+          <div class="form-group">
+            <label for="revComment">Sensory Impression / Review</label>
+            <textarea id="revComment" rows="3" placeholder="Describe the aroma, texture, space, or service..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-gold btn-block">Publish Review</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <!-- Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
